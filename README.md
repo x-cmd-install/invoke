@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,790 · **Forks**: 431 · **Open issues**: 772 · **Contributors**: 55
+- **Stars**: 4,790 · **Forks**: 434 · **Open issues**: 773 · **Contributors**: 55
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 70 · **Open PRs**: 134 · **Closed issues**: 420 · **Open issues**: 352 · **Commits**: 3782
+- **Releases**: 0 · **Merged PRs**: 70 · **Open PRs**: 136 · **Closed issues**: 420 · **Open issues**: 353 · **Commits**: 3782
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 0 | 14 | 0 | 2 | 0 |
-| last60d | 2026-10-29 | 0 | 0 | 18 | 0 | 2 | 0 |
-| 90d | 2026-09-29 | 0 | 0 | 24 | 0 | 2 | 0 |
-| last180d | 2026-07-01 | 0 | 0 | 35 | 0 | 3 | 0 |
-| 360d | 2026-01-02 | 0 | 0 | 41 | 2 | 12 | 27 |
-| last720d | 2025-01-07 | 0 | 2 | 52 | 7 | 26 | 81 |
+| 30d | 2026-11-29 | 0 | 0 | 16 | 0 | 2 | 0 |
+| last60d | 2026-10-30 | 0 | 0 | 20 | 0 | 3 | 0 |
+| 90d | 2026-09-30 | 0 | 0 | 26 | 0 | 3 | 0 |
+| last180d | 2026-07-02 | 0 | 0 | 37 | 0 | 4 | 0 |
+| 360d | 2026-01-03 | 0 | 0 | 43 | 2 | 13 | 0 |
+| last720d | 2025-01-08 | 0 | 2 | 54 | 7 | 27 | 81 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for invoke lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:20:05Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:04:52Z._
